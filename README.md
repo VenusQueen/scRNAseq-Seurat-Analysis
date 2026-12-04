@@ -54,7 +54,7 @@ Rscript R/run_seurat.R /path/to/filtered_feature_bc_matrix.h5 results/corrected 
 Rscript R/run_seurat.R /path/to/filtered_feature_bc_matrix.h5 results/legacy legacy
 ```
 
-The script produces summary and QC tables, cluster counts, UMAP, a marker dot plot, RDS and session information. Reference-based annotation and differential-expression analyses are documented historical work, not implemented in this portable script. The original notebook recorded R 4.5.3, Seurat 5.5.1, SeuratObject 5.4.0, SingleR 2.12.0 and celldex 1.20.0. No complete dependency lockfile is available. The CI workflow checks the base-R QC and PCA helper assertions only; it does not run Seurat on the original data.
+The script produces summary and QC tables, cluster counts, UMAP, a marker dot plot, RDS and session information. Reference-based annotation and differential-expression analyses are documented historical work, not implemented in this portable script. The original notebook recorded R 4.5.3, Seurat 5.5.1, SeuratObject 5.4.0, SingleR 2.12.0 and celldex 1.20.0. No complete dependency lockfile is available. The CI workflow checks the base-R QC and PCA helper assertions only; it does not run Seurat on the original data. All six assertions passed in [GitHub Actions run 47260567850](https://github.com/VenusQueen/scRNAseq-Seurat-Analysis/actions/runs/47260567850).
 
 Course source: UMD BIOI611 lab materials, [Bix4UMD/BIOI611_lab](https://github.com/Bix4UMD/BIOI611_lab). Methods reference: [Seurat](https://satijalab.org/seurat/).
 
