@@ -1,0 +1,6 @@
+results/
+data/
+*.rds
+*.h5
+.Rhistory
+.RData
