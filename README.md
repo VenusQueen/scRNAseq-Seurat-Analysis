@@ -2,7 +2,7 @@
 
 **Tasnim Ansari | M.S. Bioinformatics & Computational Biology, University of Maryland**
 
-BIOI611 coursework-derived portfolio documenting analysis of a filtered 10x PBMC gene-expression matrix on the UMD Zaratan cluster. Based on the recorded outputs of the final reviewed Homework 5 notebook. The original course notebook, instructor materials, shared input matrix, per-cell records and internal HPC paths are not redistributed. The R scripts are newly written portable supplementary adaptations.
+BIOI611 coursework-derived portfolio documenting analysis of a filtered 10x PBMC gene-expression matrix on the UMD Zaratan cluster. 
 
 ## Recorded historical results
 
