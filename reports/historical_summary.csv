@@ -1,0 +1,8 @@
+metric,value
+features_initial,24785
+cells_initial,4884
+cells_after_qc,4559
+features_after_qc,24785
+pcs_used,41
+clusters,13
+louvain_modularity,0.9573
